@@ -7,7 +7,7 @@
 ### Hola! 👋
 
 <p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Benvingut+al+meu+perfil+de+GitHub!&center=true&width=360&height=30">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=false&vCenter=true&width=435&height=30&lines=Benvingut+al+meu+perfil+de+GitHub!" alt="Benvingut al meu perfil de GitHub!" />
 </p>
 
 <img
