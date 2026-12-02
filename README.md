@@ -4,8 +4,6 @@
 
 </div>
 
-<img align="right" src="https://count.getloli.com/get/@:llucbasso?theme=moebooru">
-
 # Hola! Sóc en Lluc 👋
 
 <p align="left">
