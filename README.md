@@ -17,7 +17,7 @@
   align="right"
 />
 
-<h1 align="left">Hola! Sóc <code>&lt;/Sailok&gt;</code></h1>
+<h1 align="left">Hola! Sóc en <code>&lt;/Lluc&gt;</code></h1>
 
 Estudiant de **Desenvolupament d'Aplicacions Multiplataforma (DAM)** a l'Institut Rafael Campalans. Vinc de Sistemes Microinformàtics i Xarxes (SMX) i he fet pràctiques d'informàtica a l'Ajuntament d'Anglès. M'agrada programar en **C#**, treballar amb bases de dades i aprendre tecnologies noves.
 
@@ -45,7 +45,6 @@ Estudiant de **Desenvolupament d'Aplicacions Multiplataforma (DAM)** a l'Institu
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 
 ---
-
   <br/>
 
   [![](https://visitcount.itsvg.in/api?id=TU-USUARI&icon=0&color=0)](https://visitcount.itsvg.in)
